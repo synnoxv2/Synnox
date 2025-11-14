@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sn Tweaks</title>
+</head>
+<body>
+    <h1>Sn Tweaks</h1>
+    <div id="status">
+        LIVE
+    </div>
+    <div id="user-role">
+        🔑 {{ 'Administrateur' if is_admin else 'Utilisateur' }}
+    </div>
+    <div id="dashboard">
+        <h2>Performance Dashboard</h2>
+        <p>Surveillance en temps réel</p>
+        <div>
+            <span class="icon">⚙️</span>
+            <span>CPU Usage</span>
+            <span id="cpu-usage">0%</span>
+        </div>
+        <div>
+            <span class="icon">💾</span>
+            <span>RAM Usage</span>
+            <span id="ram-usage">0%</span>
+        </div>
+        <div>
+            <span class="icon">💿</span>
+            <span>Disk Usage</span>
+            <span id="disk-usage">0%</span>
+        </div>
+        <div>
+            <span class="icon">👾​</span>
+            <span>Game Mode</span>
+            <span id="game-mode">OFF</span>
+        </div>
+    </div>
+    <div id="performance-chart">
+        <h2>📈 Performance</h2>
+    </div>
+    <div id="system-detection">
+        <h2>Smart System Detection</h2>
+        <p>Configuration détectée automatiquement</p>
+    </div>
+    <div id="extreme-mode">
+        <h2>MODE EXTREME - MAXIMUM PERFORMANCE</h2>
+        <p>⚠️ Pousse votre PC aux limites absolues - Admin requis</p>
+        <button id="extreme-boost">EXTREME BOOST</button>
+        <p>Applique TOUTES les optimisations extrêmes en un clic</p>
+        <p>CPU + GPU + RAM + Network + Disk + Latency</p>
+    </div>
+    <div id="extreme-cpu-boost">
+        <h3>Extreme CPU Boost</h3>
+        <p>Force le CPU à 100% constant, désactive throttling, core parking et SpeedStep. Performance CPU maximale absolue.</p>
+        <button>⚠️ Redémarrage</button>
+    </div>
+    <div id="extreme-gpu-boost">
+        <h3>Extreme GPU Boost</h3>
+        <p>Désactive TDR, active GPU Scheduling matériel et supprime la préemption GPU. Latence GPU minimale.</p>
+        <button>⚠️ Redémarrage</button>
+    </div>
+    <div id="extreme-ram-boost">
+        <h3>Extreme RAM Boost</h3>
+        <p>Libère toute la RAM disponible, vide les caches, désactive paging executif. Mémoire ultra rapide.</p>
+        <button>✓ Instantané</button>
+    </div>
+    <div id="extreme-network-boost">
+        <h3>Extreme Network Boost</h3>
+        <p>Désactive Nagle, optimise buffers TCP, réduit LSO. Latence réseau ultra-basse pour gaming compétitif.</p>
+        <button>✓ Immédiat</button>
+    </div>
+    <div id="extreme-disk-boost">
+        <h3>Extreme Disk Boost</h3>
+        <p>Active write cache, désactive last access time et 8.3 naming. Vitesse disque maximale.</p>
+        <button>✓ Instantané</button>
+    </div>
+    <div id="ultra-low-latency">
+        <h3>Ultra Low Latency</h3>
+        <p>Timer 0.5ms, désactive Spectre/Meltdown protections, optimise HPET. Latence système minimale.</p>
+        <button>⚠️ Redémarrage</button>
+    </div>
+    <div id="extreme-warning">
+        <h3>⚠️ AVERTISSEMENT MODE EXTREME</h3>
+        <p>Ces optimisations poussent votre matériel à 100% de ses capacités</p>
+        <p>Parfait pour gaming compétitif, streaming pro, et workstation extrême</p>
+        <p>Gains de performance réels : +20-40% FPS, -50% latence</p>
+        <p>Redémarrage requis pour certaines optimisations</p>
+    </div>
+    <div id="general-optimizations">
+        <h2>Optimisations Générales</h2>
+        <p>Améliorez les performances Windows</p>
+        <button>Désactiver Windows Update</button>
+        <p>Arrête les mises à jour automatiques système</p>
+        <button>Optimiser Paramètres Visuels</button>
+        <p>Configure Windows pour privilégier les performances</p>
+        <button>Désactiver Notifications</button>
+        <p>Supprime toutes les notifications Windows</p>
+        <button>Désactiver Télémétrie</button>
+        <p>Bloque l'envoi de données à Microsoft</p>
+        <button>Optimiser Réseau</button>
+        <p>Active auto-tuning, RSS et ECN</p>
+        <button>Nettoyer Fichiers Temporaires</button>
+        <p>Supprime cache et fichiers temporaires</p>
+    </div>
+    <div id="app-optimizations">
+        <h2>Optimisations Applications</h2>
+        <p>Optimisez vos applications</p>
+        <div>
+            <span>🎵</span>
+            <span>Spotify</span>
+            <span>Streaming musical</span>
+        </div>
+        <div>
+            <span>💬</span>
+            <span>Discord</span>
+            <span>Communication</span>
+        </div>
+        <div>
+            <span>💾</span>
+            <span>Steam</span>
+            <span>Plateforme gaming</span>
+        </div>
+    </div>
+    <div id="exm-game-mode">
+        <h2>EXM Game Mode</h2>
+        <p>Maximum Performance & Ultra Low Latency</p>
+        <button>Smart Boost</button>
+        <p>Priorise votre jeu</p>
+        <button>CPU Optimizations</button>
+        <p>CPU à plein potentiel</p>
+    </div>
+    <div id="statistics">
+        <h2>📊 Statistics</h2>
+        <p>Statut DÉSACTIVÉ</p>
+        <p>CPU -</p>
+    </div>
+    <div id="ram-tweaks">
+        <h2>RAM Tweaks</h2>
+        <p>Optimisations mémoire</p>
+        <button>Désactiver Prefetcher</button>
+        <p>Réduit l'usage disque et RAM</p>
+        <button>Libérer Standby Memory</button>
+        <p>Nettoie la mémoire en standby</p>
+    </div>
+    <div id="bios-optimizations">
+        <h2>BIOS Optimizations</h2>
+        <p>Guide des optimisations BIOS</p>
+    </div>
+</body>
+</html>
