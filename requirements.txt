@@ -1,0 +1,6 @@
+ultralytics
+customtkinter
+mss
+pynput
+numpy
+opencv-python
