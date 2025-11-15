@@ -1,0 +1,7 @@
+customtkinter
+ultralytics
+torch
+mss
+opencv-python
+numpy
+pynput
